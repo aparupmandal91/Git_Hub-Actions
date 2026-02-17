@@ -1,0 +1,21 @@
+name: My First Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Give permission
+        run: chmod +x script.sh
+
+      - name: Run script
+        run: ./script.sh
+
