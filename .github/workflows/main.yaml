@@ -10,12 +10,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Give permission
+      - name: Give execute permission
         run: chmod +x script.sh
 
-      - name: Run script
+      - name: Run shell script
         run: ./script.sh
+
 
